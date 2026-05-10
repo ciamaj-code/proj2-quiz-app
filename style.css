@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    color: #222;
+    margin-top: 40px;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+p, label, span {
+    font-size: 16px;
+}
+
+form, .card {
+    background: white;
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #2f6fed;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1f55b8;
+}
+
+select, input[type="text"], input[type="password"] {
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input[type="radio"] {
+    margin: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+div[style="text-align: right;"] {
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+div[style="text-align: right;"] a button {
+    background-color: #444;
+}
+
+div[style="text-align: right;"] a button:hover {
+    background-color: #666;
+}
